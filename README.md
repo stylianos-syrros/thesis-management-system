@@ -110,7 +110,7 @@ Passwords are stored using **BCrypt hashing**.
 
 3. Create the database:
    ```sql
-   CREATE DATABASE diplomas;
+   Run the SQL script: src/main/resources/DDL/ProjectTexnologies.sql
    ```
 
 4. Run the application:
