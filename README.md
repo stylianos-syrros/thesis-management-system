@@ -63,6 +63,15 @@ Security is implemented using **Spring Security** with role-based authorization.
 
 ---
 
+## Database Setup
+
+Run the SQL script located at:
+src/main/resources/DDL/ProjectTexnologies.sql
+
+This will create the database schema and required tables.
+
+---
+
 ## 🗄️ Database
 
 The application uses a **MySQL** database.
@@ -90,7 +99,7 @@ Passwords are stored using **BCrypt hashing**.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/thesis-management-system.git
+   git clone https://github.com/stylianos-syrros/thesis-management-system.git
    cd thesis-management-system
    ```
 
